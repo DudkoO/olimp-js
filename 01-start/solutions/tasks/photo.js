@@ -2,8 +2,8 @@
 // Фотографія n x n, рамка навколо неї товщиною t з кожного боку.
 // Яка площа рамки?
 // Вхід: два числа n і t (3 <= n <= 10^9, 2t < n). Вихід: одне число.
-// Запуск: node foto.js < foto.in.txt      (правильна відповідь: 56)
-//         node foto.js < foto-big.in.txt  (правильна відповідь: 2999999990000000008)
+// Запуск: node photo.js < photo.in.txt      (правильна відповідь: 56)
+//         node photo.js < photo-big.in.txt  (правильна відповідь: 2999999990000000008)
 
 const input = require('fs').readFileSync(0, 'utf8');
 const words = input.split(/\s+/).filter(w => w !== '');

@@ -1,5 +1,5 @@
 // 04. Масиви
-// Запуск: node 04-masyvy.js
+// Запуск: node 04-arrays.js
 //
 // Загальна форма запису:
 //   let ім'я = [значення1, значення2, ...];
@@ -31,3 +31,10 @@ for (let i = 1; i < a.length; i++) {
 console.log(best);               // 9
 
 // TODO: порахуйте, скільки в масиві a чисел, більших за 4
+let count = 0;
+for (let i = 0; i < a.length; i++) {
+    if (a[i] > 4) {
+        count++;
+    }
+}
+console.log(count);              // 3

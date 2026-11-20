@@ -17,10 +17,10 @@ node 01-start/03-for.js
 Задача з вхідними даними з файлу (знак `<` подає файл програмі на вхід):
 
 ```
-node 01-start/tasks/tura.js < 01-start/tasks/tura.in.txt
+node 01-start/tasks/rook.js < 01-start/tasks/rook.in.txt
 ```
 
-Можна і без файлу: запустити `node tura.js`, ввести дані руками, а потім натиснути `Ctrl+Z` і `Enter` (Windows) або `Ctrl+D` (Mac, Linux).
+Можна і без файлу: запустити `node rook.js`, ввести дані руками, а потім натиснути `Ctrl+Z` і `Enter` (Windows) або `Ctrl+D` (Mac, Linux).
 
 ## Як надсилати на eolymp
 
@@ -34,7 +34,7 @@ node 01-start/tasks/tura.js < 01-start/tasks/tura.in.txt
 - `shortcuts.md` - гарячі клавіші, які пришвидшують роботу
 - `template.js` - шаблон для кожної нової задачі
 - `01-start/` - заняття 1: змінні, if, цикли, масиви, ввід, змінна стану, BigInt, перші задачі
-- `01-start/rozvyazky/` - ті самі файли з дописаними TODO і розв'язаними задачами: спершу спробуйте самі, потім звіртеся
+- `01-start/solutions/` - ті самі файли з дописаними TODO і розв'язаними задачами: спершу спробуйте самі, потім звіртеся
 
 ## Посилання
 
